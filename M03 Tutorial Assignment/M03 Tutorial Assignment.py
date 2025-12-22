@@ -18,7 +18,7 @@ if __name__ == "__main__":
     print(f"Sorted array: {sorted_array}")
 
 
-#Binary Search
+ #Binary Search
 class Solution:
     def binarysearch(self, arr, k):
         left = 0
